@@ -1,0 +1,20 @@
+{
+  "scanned_files": 2534,
+  "total_records": 118,
+  "matches": 118,
+  "errors": 0,
+  "password_type_stats": {
+    "plain-or-unknown": 118
+  },
+  "parse_source_stats": {
+    "urlencoded": 114,
+    "kv": 118,
+    "json": 4
+  },
+  "confidence_buckets": {
+    "90-100": 110,
+    "70-89": 8,
+    "50-69": 0,
+    "0-49": 0
+  }
+}
